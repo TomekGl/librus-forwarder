@@ -12,7 +12,7 @@
     "dev": "tsc -p tsconfig.json --watch --preserveWatchOutput & node --watch dist/index.js"
   },
   "dependencies": {
-    "fastify": "^5.12.8",
+    "fastify": "^5.12.10",
     "librus-api": "^2.20.0",
     "pino": "^10.4.0",
     "pino-pretty": "^13.2.0"
